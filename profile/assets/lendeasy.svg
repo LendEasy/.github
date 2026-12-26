@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 292" width="1200" height="292" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">LendEasy</title>
+  <desc id="desc">A conversation, a signed agreement and a payment flow into one verified account.</desc>
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".35">
+      <stop stop-color="#052F3A"/>
+      <stop offset=".45" stop-color="#062F39"/>
+      <stop offset=".78" stop-color="#0B5261"/>
+      <stop offset="1" stop-color="#063842"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#55E7AE" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#119F8A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lines" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#119F8A" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#55E7AE"/>
+      <stop offset="1" stop-color="#82F8BF" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".8" y2="1">
+      <stop stop-color="#10656C"/>
+      <stop offset="1" stop-color="#052F3A"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".65" y2="1">
+      <stop stop-color="#ECFFF9"/>
+      <stop offset=".5" stop-color="#82F8BF"/>
+      <stop offset="1" stop-color="#55E7AE"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.3" fill="#82F8BF" opacity=".21"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="292" rx="24"/>
+    </clipPath>
+    <linearGradient id="le-fill" x1="34" y1="103" x2="190" y2="17" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D9488"/>
+      <stop offset="0.26" stop-color="#119F8A"/>
+      <stop offset="0.52" stop-color="#32CF9F"/>
+      <stop offset="0.78" stop-color="#55E7AE"/>
+      <stop offset="1" stop-color="#82F8BF"/>
+    </linearGradient>
+    <linearGradient id="le-shade" x1="72" y1="96" x2="151" y2="41" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#052F3A" stop-opacity="0.38"/>
+      <stop offset="0.72" stop-color="#052F3A" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#052F3A" stop-opacity="0"/>
+    </linearGradient>
+    <path id="mark" d="M70.75 92.75C75.43 89.94 83.77 87.11 86.50 82.25C89.18 77.48 86.30 69.51 87.25 64.00C88.07 59.24 89.49 55.21 91.25 51.00C93.05 46.70 95.22 42.42 98.00 38.50C100.91 34.40 104.67 30.11 108.50 27.00C112.05 24.13 115.97 21.75 120.00 20.25C123.90 18.80 128.77 18.00 132.25 18.00C134.83 18.00 136.71 18.48 139.00 19.25C141.61 20.13 144.76 21.60 147.00 23.25C149.01 24.74 150.65 26.75 152.00 28.50C153.15 30.00 154.01 31.01 154.75 33.00C155.94 36.17 157.16 42.31 157.00 46.25C156.86 49.48 155.72 52.40 154.75 55.00C153.91 57.24 153.33 58.96 151.75 61.00C149.50 63.91 145.98 66.69 141.50 70.00C134.36 75.28 115.97 84.73 112.00 88.25C110.79 89.32 110.25 89.88 110.00 90.75C109.79 91.48 109.88 92.26 110.25 93.00C110.77 94.03 112.34 95.20 113.50 96.00C114.60 96.76 115.59 97.42 117.00 97.75C118.89 98.20 121.97 98.23 124.00 97.75C125.72 97.34 126.69 96.71 128.50 95.50C131.91 93.22 138.17 85.37 142.00 83.75C144.22 82.81 146.12 82.79 148.00 83.25C149.96 83.73 152.17 85.13 153.50 86.75C154.87 88.43 156.25 91.05 156.00 93.25C155.71 95.80 152.74 98.59 150.75 101.00C148.74 103.43 146.77 105.56 144.00 107.75C140.50 110.52 135.76 114.24 131.00 115.75C126.12 117.30 118.81 117.01 115.00 116.75C112.85 116.60 111.82 116.39 110.00 115.75C107.54 114.89 104.09 113.02 101.75 111.50C99.80 110.24 98.15 109.01 96.75 107.50C95.42 106.07 94.59 103.60 93.50 102.75C92.84 102.23 92.47 101.89 91.50 102.00C88.30 102.35 76.75 112.45 72.00 114.75C69.53 115.95 68.34 116.37 66.00 116.75C62.92 117.25 58.35 117.39 55.00 116.75C51.99 116.18 49.24 115.03 46.75 113.50C44.24 111.96 41.76 109.80 40.00 107.50C38.30 105.28 37.06 102.88 36.25 100.00C35.28 96.55 34.85 91.78 35.25 88.00C35.62 84.48 36.49 82.64 38.25 78.00C42.65 66.40 58.02 23.32 65.75 18.75C68.33 17.23 71.00 18.49 73.00 19.25C74.72 19.90 76.13 21.32 77.25 22.50C78.22 23.51 79.02 24.27 79.50 25.75C80.28 28.14 80.71 31.45 79.75 36.00C77.53 46.56 59.09 75.92 56.25 86.00C55.10 90.08 54.58 93.09 55.25 95.00C55.65 96.13 56.58 96.75 57.50 97.25C58.48 97.78 59.59 98.20 61.00 98.00C63.49 97.65 67.17 94.90 70.75 92.75ZM112.75 52.00C111.56 54.02 110.19 55.79 109.25 58.00C108.23 60.42 107.01 64.03 107.00 66.00C107.00 67.15 106.95 68.45 107.75 68.75C110.44 69.76 130.59 54.69 134.50 51.00C135.84 49.74 136.21 49.25 136.75 48.00C137.43 46.41 138.31 43.76 137.75 42.00C137.16 40.15 134.92 37.89 133.00 37.25C131.03 36.59 128.37 37.23 126.00 38.25C122.90 39.58 118.79 43.15 116.50 45.75C114.72 47.77 113.97 49.93 112.75 52.00Z" fill-rule="evenodd"/>
+    <clipPath id="le-clip"><use href="#mark"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sea)" d="M0 0h1200v292H0z"/>
+    <ellipse cx="34" cy="316" rx="370" ry="284" fill="url(#light)" opacity=".62"/>
+    <ellipse cx="1018" cy="147" rx="332" ry="274" fill="url(#light)"/>
+    <path d="M635 0h565v292H635z" fill="url(#dots)"/>
+    <g stroke="url(#lines)" stroke-width="1.4" opacity=".29">
+      <path d="M-145 318C393 156 545 479 885 201S1160 25 1280 5"/>
+      <path d="M-120 318C410 164 554 473 891 206S1160 34 1280 15"/>
+      <path d="M-95 318C427 172 563 467 897 211S1160 43 1280 25"/>
+      <path d="M-70 318C444 180 572 461 903 216S1160 52 1280 35"/>
+      <path d="M-45 318C461 188 581 455 909 221S1160 61 1280 45"/>
+      <path d="M-20 318C478 196 590 449 915 226S1160 70 1280 55"/>
+      <path d="M5 318C495 204 599 443 921 231S1160 79 1280 65"/>
+      <path d="M30 318C512 212 608 437 927 236S1160 88 1280 75"/>
+      <path d="M55 318C529 220 617 431 933 241S1160 97 1280 85"/>
+      <path d="M80 318C546 228 626 425 939 246S1160 106 1280 95"/>
+      <path d="M105 318C563 236 635 419 945 251S1160 115 1280 105"/>
+      <path d="M210 -50C600 143 689 -122 929 53S1142 282 1284 172"/>
+      <path d="M228 -50C600 129 689 -116 929 47S1142 270 1284 163"/>
+      <path d="M246 -50C600 115 689 -110 929 41S1142 258 1284 154"/>
+      <path d="M264 -50C600 101 689 -104 929 35S1142 246 1284 145"/>
+      <path d="M282 -50C600 87 689 -98 929 29S1142 234 1284 136"/>
+      <path d="M300 -50C600 73 689 -92 929 23S1142 222 1284 127"/>
+      <path d="M318 -50C600 59 689 -86 929 17S1142 210 1284 118"/>
+    </g>
+    <g transform="translate(40 62) scale(3.5)">
+      <svg x="0" y="2" width="44" height="44" viewBox="28 0 136 136">
+        <use href="#mark" fill="url(#le-fill)"/>
+        <g clip-path="url(#le-clip)">
+          <path d="M88 72 C104 84 130 88 154 80" stroke="url(#le-shade)" stroke-width="12" stroke-linecap="round" opacity=".42"/>
+        </g>
+      </svg>
+      <text x="48" y="33" font-family="'Open Sauce Sans',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="-.5" textLength="120" lengthAdjust="spacingAndGlyphs"><tspan fill="#F2FFFC">Lend</tspan><tspan fill="#82F8BF">Easy</tspan></text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#55E7AE" stroke-width="3">
+        <path d="M811 62h26c58 0 49 54 106 54M757 146h186M805 230h32c58 0 49-54 106-54"/>
+      </g>
+      <g stroke="#0D6F76" stroke-width="5" fill="#DFFFF4">
+        <circle cx="885" cy="82" r="7"/>
+        <circle cx="822" cy="146" r="7"/>
+        <circle cx="885" cy="210" r="7"/>
+      </g>
+      <g stroke="#A1FBD6" stroke-width="3.6" fill="url(#paper)">
+        <path d="M750 33h42a19 19 0 0 1 19 19v17a19 19 0 0 1-19 19h-25l-19 13V88a19 19 0 0 1-17-19V52a19 19 0 0 1 19-19Z"/>
+        <path d="M748 58v5m9-11v17m9-25v33m10-28v23m10-18v13m9-9v5" stroke="#F2FFFC" stroke-width="4.5"/>
+        <path d="M701 109h32l22 22v43a9 9 0 0 1-9 9h-45a9 9 0 0 1-9-9v-56a9 9 0 0 1 9-9Z"/>
+        <path d="M733 110v15a6 6 0 0 0 6 6h15M705 129h14m-14 12h28"/>
+        <path d="M704 170c12-4 23-26 13-19-9 6-7 27 6 12 8-11 2 10 11 2l9-3" stroke="#F2FFFC"/>
+        <circle cx="771" cy="230" r="34"/>
+        <path d="M782 217c-4-6-21-6-21 3 0 12 22 5 22 18 0 10-17 12-24 4m12-33v42" stroke="#F2FFFC" stroke-width="4.3"/>
+      </g>
+      <g stroke="#82F8BF" stroke-width="3.8">
+        <rect x="956" y="52" width="146" height="168" rx="18" fill="#0B5261" opacity=".62"/>
+        <rect x="941" y="65" width="146" height="168" rx="18" fill="url(#paper)" stroke="url(#mint)"/>
+        <path d="M971 66v166M933 114h16m-16 32h16m-16 32h16"/>
+        <path d="M992 96h47" stroke="#F2FFFC" stroke-width="7"/>
+        <path d="M992 119h35m16 0h22m-73 22h26m25 0h22m-73 22h35m-35 22h17" stroke-width="5"/>
+        <circle cx="1084" cy="203" r="49" fill="#052F3A" stroke="none"/>
+        <circle cx="1084" cy="203" r="42" fill="url(#mint)" stroke="none"/>
+        <path d="m1065 203 13 13 25-27" stroke="#06404A" stroke-width="9"/>
+      </g>
+    </g>
+  </g>
+</svg>
